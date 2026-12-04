@@ -41,7 +41,6 @@
                            styleClass="lead" wrapText="true" maxWidth="640" />
                 </VBox>
 
-                <!-- Εμφανίζεται μόνο όταν υπάρχει ήδη ανοιχτή δήλωση (πρόληψη διπλής δήλωσης) -->
                 <VBox fx:id="duplicateCard" styleClass="notice" spacing="10">
                     <HBox spacing="14" alignment="CENTER_LEFT">
                         <Label fx:id="duplicateTag" styleClass="tag" />
@@ -54,7 +53,6 @@
                     </HBox>
                 </VBox>
 
-                <!-- Τα κενά 1px αφήνουν να φανεί το φόντο του GridPane: έτσι σχηματίζονται οι γραμμές -->
                 <GridPane styleClass="category-grid" hgap="1" vgap="1">
                     <columnConstraints>
                         <ColumnConstraints percentWidth="33.33" hgrow="ALWAYS" />
