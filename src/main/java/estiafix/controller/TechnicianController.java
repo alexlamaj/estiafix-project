@@ -93,6 +93,15 @@ public class TechnicianController {
 
         });
 
+        dateColumn.setCellValueFactory(cell -> new SimpleObjectProperty<>(cell.getValue().getCreatedAt()));
+        dateColumn.setCellFactory(column -> new TableCell<>() {
+            @Override
+            protected void updateItem(LocalDateTime date, boolean empty) {
+                super.updateItem(date, empty);
+                setText(empty || date == null ? null : Formats.dateTime(date));
+            }
+        });
+
         statusColumn.setCellValueFactory(cell -> new SimpleObjectProperty<>(cell.getValue().getStatus()));
         statusColumn.setCellFactory(column -> Ui.statusTagCell());
 
